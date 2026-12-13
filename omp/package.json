@@ -1,0 +1,53 @@
+{
+  "name": "@kalsenti/omp-extension",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Kalsenti provider for Oh My Pi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalsenti-limited/Kalsenti-Harness-Integrations.git",
+    "directory": "omp"
+  },
+  "homepage": "https://github.com/kalsenti-limited/Kalsenti-Harness-Integrations/tree/main/omp",
+  "bugs": {
+    "url": "https://github.com/kalsenti-limited/Kalsenti-Harness-Integrations/issues"
+  },
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "kalsenti",
+    "provider"
+  ],
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "omp": {
+    "name": "Kalsenti for Oh My Pi",
+    "description": "Kalsenti models with browser sign-in, live catalog prices, and expiry notices.",
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@oh-my-pi/pi-ai": "^18.22.1",
+    "@oh-my-pi/pi-coding-agent": "^18.22.1",
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "omp": ">=18"
+  }
+}

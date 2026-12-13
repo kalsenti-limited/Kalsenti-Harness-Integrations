@@ -1,0 +1,14 @@
+# librechat.yaml — mount into the container at /app/librechat.yaml.
+# Set KALSENTI_API_KEY in .env (or use apiKey: 'user_provided').
+
+endpoints:
+  custom:
+    - name: 'Kalsenti'
+      apiKey: '${KALSENTI_API_KEY}'
+      baseURL: 'https://gateway.kalsenti.ai/v1'
+      models:
+        default: ['deepseek-v4-1-flash']
+        fetch: true
+      titleConvo: true
+      titleModel: 'deepseek-v4-1-flash'
+      modelDisplayLabel: 'Kalsenti'

@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "name": "kalsenti",
+      "type": "openai",
+      "baseUrl": "https://gateway.kalsenti.ai/v1",
+      "apiKey": "sk-kalsenti-REPLACE"
+    }
+  ],
+  "models": [
+    {
+      "id": "deepseek-v4-1-flash",
+      "provider": "kalsenti",
+      "maxPromptTokens": 1000000,
+      "maxOutputTokens": 262144
+    }
+  ]
+}

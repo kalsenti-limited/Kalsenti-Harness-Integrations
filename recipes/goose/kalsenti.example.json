@@ -1,0 +1,16 @@
+{
+  "name": "kalsenti",
+  "engine": "openai",
+  "display_name": "Kalsenti",
+  "description": "Kalsenti gateway",
+  "api_key_env": "KALSENTI_API_KEY",
+  "base_url": "https://gateway.kalsenti.ai/v1/chat/completions",
+  "models": [
+    {
+      "name": "deepseek-v4-1-flash",
+      "context_limit": 1000000
+    }
+  ],
+  "supports_streaming": true,
+  "requires_auth": true
+}

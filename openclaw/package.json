@@ -1,0 +1,27 @@
+{
+  "name": "@kalsenti/openclaw-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Kalsenti provider plugin for OpenClaw",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalsenti-limited/Kalsenti-Harness-Integrations.git",
+    "directory": "openclaw"
+  },
+  "files": [
+    "src",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.11.5"
+    }
+  }
+}

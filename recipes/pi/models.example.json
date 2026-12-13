@@ -1,0 +1,80 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "kalsenti": {
+      "name": "Kalsenti",
+      "baseUrl": "https://gateway.kalsenti.ai/v1",
+      "api": "openai-completions",
+      "apiKey": "KALSENTI_API_KEY",
+      "authHeader": true,
+      "models": [
+        {
+          "id": "deepseek-v4-1-flash",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0.035,
+            "output": 0.48,
+            "cacheRead": 0.01,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "deepseek-v4-1-flash-abliterated",
+          "name": "DeepSeek V4.1 Flash (Abliterated)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0.17,
+            "output": 0.64,
+            "cacheRead": 0.027,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "glm-5-3-abliterated",
+          "name": "GLM 5.3 (Abliterated)",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1.1,
+            "output": 3.1,
+            "cacheRead": 0.2,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1050000,
+          "maxTokens": 131000
+        },
+        {
+          "id": "glm-5-3-flash-abliterated",
+          "name": "GLM 5.3 Flash (Abliterated)",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0.15,
+            "output": 0.54,
+            "cacheRead": 0.09,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1050000,
+          "maxTokens": 131000
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "@kalsenti/omp-extension",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Kalsenti provider for Oh My Pi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalsenti-limited/Kalsenti-Harness-Integrations.git",
+    "directory": "omp"
+  },
+  "homepage": "https://github.com/kalsenti-limited/Kalsenti-Harness-Integrations/tree/main/omp",
+  "bugs": {
+    "url": "https://github.com/kalsenti-limited/Kalsenti-Harness-Integrations/issues"
+  },
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "kalsenti",
+    "provider"
+  ],
+  "main": "./omp/src/index.ts",
+  "types": "./omp/src/index.ts",
+  "omp": {
+    "name": "Kalsenti for Oh My Pi",
+    "description": "Kalsenti models with browser sign-in, live catalog prices, and expiry notices.",
+    "extensions": [
+      "./omp/src/index.ts"
+    ]
+  },
+  "files": [
+    "omp/src",
+    "omp/README.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "refresh-catalogs": "node scripts/refresh-catalogs.mjs"
+  },
+  "engines": {
+    "omp": ">=18"
+  }
+}

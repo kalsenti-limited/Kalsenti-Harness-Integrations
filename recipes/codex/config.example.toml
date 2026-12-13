@@ -1,0 +1,15 @@
+model = "deepseek-v4-1-flash"
+model_provider = "kalsenti"
+# Codex enables its hosted web-search tool and sub-agent namespace by default.
+# The Kalsenti gateway forwards function tools only, so turn both off or every
+# request fails with "That tool type is not supported".
+web_search = "disabled"
+
+[agents]
+enabled = false
+
+[model_providers.kalsenti]
+name = "Kalsenti"
+base_url = "https://gateway.kalsenti.ai/v1"
+env_key = "KALSENTI_API_KEY"
+wire_api = "responses"

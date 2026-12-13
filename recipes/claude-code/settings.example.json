@@ -1,0 +1,11 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://gateway.kalsenti.ai",
+    "ANTHROPIC_AUTH_TOKEN": "sk-kalsenti-REPLACE",
+    "ANTHROPIC_MODEL": "deepseek-v4-1-flash",
+    "ANTHROPIC_SMALL_FAST_MODEL": "deepseek-v4-1-flash",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4-1-flash",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-v4-1-flash",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4-1-flash"
+  }
+}

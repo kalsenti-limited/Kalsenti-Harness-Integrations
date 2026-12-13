@@ -1,0 +1,13 @@
+{
+  "customModels": [
+    {
+      "model": "deepseek-v4-1-flash",
+      "displayName": "DeepSeek V4.1 Flash",
+      "baseUrl": "https://gateway.kalsenti.ai/v1",
+      "apiKey": "${KALSENTI_API_KEY}",
+      "provider": "generic-chat-completion-api",
+      "maxOutputTokens": 262144,
+      "maxContextLimit": 1000000
+    }
+  ]
+}

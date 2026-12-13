@@ -1,0 +1,8 @@
+# ~/.config/gptme/config.toml (secrets may go in config.local.toml)
+# Export KALSENTI_API_KEY before running gptme.
+
+[[providers]]
+name = "kalsenti"
+base_url = "https://gateway.kalsenti.ai/v1"
+api_key_env = "KALSENTI_API_KEY"
+default_model = "deepseek-v4-1-flash"

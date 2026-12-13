@@ -1,0 +1,5 @@
+name: kalsenti-provider
+kind: model-provider
+version: 1.0.0
+description: Kalsenti — OpenAI-compatible gateway for hosted and open models
+author: Kalsenti

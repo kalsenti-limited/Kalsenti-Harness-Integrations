@@ -1,0 +1,16 @@
+active_model = "kalsenti-deepseek-v4-1-flash"
+
+[[providers]]
+name = "kalsenti"
+api_base = "https://gateway.kalsenti.ai/v1"
+api_style = "openai"
+backend = "generic"
+api_key_env_var = "KALSENTI_API_KEY"
+
+[[models]]
+name = "deepseek-v4-1-flash"
+provider = "kalsenti"
+alias = "kalsenti-deepseek-v4-1-flash"
+temperature = 0.2
+input_price = 0.035
+output_price = 0.48

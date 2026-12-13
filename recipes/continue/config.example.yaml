@@ -1,0 +1,21 @@
+name: Kalsenti
+version: 1.0.0
+schema: v1
+models:
+  - name: DeepSeek V4.1 Flash
+    provider: openai
+    model: deepseek-v4-1-flash
+    apiBase: https://gateway.kalsenti.ai/v1
+    apiKey: ${{ secrets.KALSENTI_API_KEY }}
+    roles:
+      - chat
+      - edit
+      - apply
+  - name: DeepSeek V4.1 Flash
+    provider: openai
+    model: deepseek-v4-1-flash
+    apiBase: https://gateway.kalsenti.ai/v1
+    apiKey: ${{ secrets.KALSENTI_API_KEY }}
+    roles:
+      - chat
+      - edit

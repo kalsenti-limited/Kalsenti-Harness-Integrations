@@ -1,0 +1,11 @@
+default_model = "kalsenti-deepseek-v4-1-flash"
+
+[providers.kalsenti]
+type = "openai_legacy"
+base_url = "https://gateway.kalsenti.ai/v1"
+api_key = "sk-kalsenti-REPLACE"
+
+[models.kalsenti-deepseek-v4-1-flash]
+provider = "kalsenti"
+model = "deepseek-v4-1-flash"
+max_context_size = 1000000

@@ -1,0 +1,16 @@
+{
+  "security": { "auth": { "selectedType": "openai" } },
+  "model": { "name": "deepseek-v4-1-flash" },
+  "modelProviders": {
+    "openai": [
+      {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "wireApi": "chat-completions",
+        "envKey": "KALSENTI_API_KEY",
+        "baseUrl": "https://gateway.kalsenti.ai/v1",
+        "generationConfig": { "contextWindowSize": 1000000 }
+      }
+    ]
+  }
+}

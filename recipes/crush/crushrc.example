@@ -1,0 +1,12 @@
+# ~/.config/crush/crushrc (Windows: %USERPROFILE%\.config\crush\crushrc)
+# Export KALSENTI_API_KEY before starting Crush.
+
+provider add kalsenti --type completions \
+  --base-url "https://gateway.kalsenti.ai/v1" \
+  --api-key "$KALSENTI_API_KEY" \
+  --discover-models
+
+model add kalsenti/deepseek-v4-1-flash --name "Qwen 4 Max" \
+  --context-window 1000000 --default-max-tokens 262144
+
+model large kalsenti/deepseek-v4-1-flash
